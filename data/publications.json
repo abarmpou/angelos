@@ -9,7 +9,7 @@
         "doi": "https://doi.org/10.48550/arXiv.2611.34649",
         "abstract":"This paper introduces Atunda, the first systematically collected video dataset of Afrogenic dance moves, designed for training and evaluating deep learning models for movement classification. The first phase of the dataset includes nearly 400 videos covering 13 distinct dance moves from African and African Diaspora performative culture, making it the first AI-ready resource of its kind. Using this dataset, we train and evaluate various configurations of temporal convolutional neural networks, achieving a classification accuracy exceeding 95%. The baseline results provide a benchmark for future studies in movement classification, especially in the understudied area of Afrogenic performative culture and tradition. This work lays the foundation for developing in the future digital metrics of similarity, automated attribution systems, and tools that preserve and promote the cultural heritage of Afrogenic dances.",
         "image":"assets/pank2026real.jpg",
-        "feature":98,
+        "feature":98
         }
     },
      {
